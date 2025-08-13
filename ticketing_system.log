@@ -1,0 +1,212 @@
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 1 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 5 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 1 released a ticket. Total released: 1
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 3 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 5 successfully purchased a ticket. Total tickets: 1
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 3 released a ticket. Total released: 1
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 2 released a ticket. Available: 2
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 2 released a ticket. Total released: 1
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 1 bought a ticket. Remaining: 1
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 1 successfully purchased a ticket. Total tickets: 1
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 2 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:50 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 2 successfully purchased a ticket. Total tickets: 1
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 1 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 1 released a ticket. Total released: 2
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 1 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 1 successfully purchased a ticket. Total tickets: 2
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 3 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 3 released a ticket. Total released: 2
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 2 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 2 successfully purchased a ticket. Total tickets: 2
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 2 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 2 released a ticket. Total released: 2
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 3 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:51 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 3 successfully purchased a ticket. Total tickets: 1
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 1 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 1 released a ticket. Total released: 3
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 1 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 1 successfully purchased a ticket. Total tickets: 3
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 3 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 3 released a ticket. Total released: 3
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 2 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 2 successfully purchased a ticket. Total tickets: 3
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 2 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 2 released a ticket. Total released: 3
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 1 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:52 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 1 successfully purchased a ticket. Total tickets: 4
+
+Dec 14, 2024 9:11:53 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 1 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:53 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 1 released a ticket. Total released: 4
+
+Dec 14, 2024 9:11:53 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 1 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:53 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 1 successfully purchased a ticket. Total tickets: 5
+
+Dec 14, 2024 9:11:54 pm com.myproject.ticket.main.TicketingSystem lambda$startSystem$0
+
+INFO: All tickets have been sold. Initiating system shutdown...
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 1 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 1 released a ticket. Total released: 1
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 3 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 3 successfully purchased a ticket. Total tickets: 1
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 3 released a ticket. Available: 1
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 3 released a ticket. Total released: 1
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.model.TicketPool releaseTicket
+
+INFO: Vendor 2 released a ticket. Available: 2
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.actor.Vendor run
+
+INFO: Vendor 2 released a ticket. Total released: 1
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 1 bought a ticket. Remaining: 1
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 1 successfully purchased a ticket. Total tickets: 1
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.model.TicketPool purchaseTicket
+
+INFO: Customer 2 bought a ticket. Remaining: 0
+
+Dec 14, 2024 9:11:59 pm com.myproject.ticket.actor.Customer run
+
+INFO: Customer 2 successfully purchased a ticket. Total tickets: 1
+
